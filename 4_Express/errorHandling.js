@@ -6,8 +6,6 @@ const PORT = 8000;
 // middleware
 app.use(express.json());
 
-
-
 // home route
 app.get("/", (req, res) => {
 
@@ -17,7 +15,6 @@ app.get("/", (req, res) => {
     });
 
 });
-
 
 
 // try catch error
